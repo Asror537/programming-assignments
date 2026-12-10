@@ -1,0 +1,5 @@
+colors = ["red", "green", "blue", "green"]
+colors.remove("green")
+var = colors.pop()
+
+print(colors, var)
